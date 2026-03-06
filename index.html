@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mental Browser - متصفح المستقبل</title>
+    <!-- CSS and JS all in one file for mental company web profile -->
+    <style>
+        :root {
+            --bg: #0C0C0C;
+            --surface: #1E1E1E;
+            --accent: #00FF00;
+            --text: #FFFFFF;
+            --text-muted: #A9A9B0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(180deg, #111 0%, #000 100%);
+            border-bottom: 1px solid #333;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--accent);
+            margin: 10px 0;
+            text-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+        }
+
+        .card {
+            background: var(--surface);
+            padding: 40px;
+            border-radius: 16px;
+            margin: 40px auto;
+            max-width: 800px;
+            border: 1px solid #333;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: var(--accent);
+            color: #000;
+            font-weight: bold;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: 0.3s;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            box-shadow: 0 0 20px var(--accent);
+            transform: scale(1.05);
+        }
+
+        .icon {
+            width: 140px;
+            height: 140px;
+            border-radius: 24px;
+            box-shadow: 0 0 30px rgba(0, 255, 0, 0.2);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            display: inline-block;
+            margin-top: 0;
+        }
+
+        ul {
+            padding-right: 20px;
+        }
+
+        li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="hero">
+        <img src="mental_browser_icon.png" class="icon" alt="Mental Browser Logo">
+        <h1>Mental Browser</h1>
+        <p style="font-size: 1.5rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;">المتصفح الأقوى والأذكى
+            المطور برمجياً لينافس عمالقة التكنولوجيا.</p>
+        <a href="../windows/MentalBrowser_Setup.exe" class="btn" onclick="trackDownload()">🚀 تحميل متصفح Mental لنظام
+            Windows</a>
+    </div>
+
+    <div class="card">
+        <h2>عن شركة MENTAL</h2>
+        <p style="font-size: 1.1rem; text-align: justify;">
+            شركة <strong>Mental</strong> هي كيان تقني وبرمجي متقدم يهدف لمنافسة كبرى وأعرق الشركات العالمية مثل Google.
+            تأسست الشركة برؤية لتغيير مفهوم التكنولوجيا على يد المؤسس ورئيس الشركة السيد <strong>إبراهيم أحمد رفعت رايم
+                محمد عبد الرحيم</strong>، بمساعدة المساعد الإداري والتنفيذي السيد <strong>وائل فتحي</strong>.
+        </p>
+        <p style="font-size: 1.1rem; text-align: justify;">
+            نقوم بتطوير أدوات احترافية مدعومة بالذكاء الاصطناعي وتقنيات برمجية خارقة لدعم المبرمجين والمستخدمين، وإعادة
+            صياغة تجربة تصفح الإنترنت بالكامل لتكون أسرع، وأكثر أماناً وإلهاماً.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>المميزات الخارقة للمتصفح</h2>
+        <ul>
+            <li><strong>محرك بحث ذكي مدمج (C++ TF-IDF):</strong> يوفر نتائج فورية ودقيقة داخل المتصفح، متفوقاً على آليات
+                البحث التقليدية بفضل الاعتماد على بنية الموارد المحلية وخوارزميات مخصصة للذكاء الصناعي.</li>
+            <li><strong>مدير تحميل لا يُقهر (Go SmartDownloader):</strong> يمكنك استئناف التحميل عند انقطاع الإنترنت بلا
+                أي ضياع في البيانات، بفضل تقنية خيوط المعالجة المتوازية وقراءة نطاق الملفات الديناميكية المتوافقة مع
+                أعتى السيرفرات.</li>
+            <li><strong>واجهة وتيرمينال المخترقين (Root Terminal):</strong> التحكم الكامل بالمتصفح، الكاش المخفي، وجدولة
+                التحميلات من خلال شاشة أوامر خاصة بالمحترفين والمطورين، لبيئة أكثر مرونة من Google Chrome أو Opera.</li>
+            <li><strong>حماية واستقرار:</strong> تم بناء المتصفح على معمارية عازلة للصفحات (Sandbox Sandbox-IPC) لمنع
+                تسرب البيانات والتصدي للبرامج الخبيثة ووقف الهجمات بشكل لحظي.</li>
+        </ul>
+    </div>
+
+    <script>
+        // Simple JS Tracker
+        function trackDownload() {
+            console.log("Download initiated for Mental Browser Windows x64 Version.");
+            alert("شكراً لتحميل متصفح MENTAL! سيبدأ التحميل الآن.\nتأكد من تنصيب الملف بـصلاحيات المسؤول (Run as Administrator).");
+        }
+    </script>
+</body>
+
+</html>
