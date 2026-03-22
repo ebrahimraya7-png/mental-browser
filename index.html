@@ -1,146 +1,214 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mental Browser - متصفح المستقبل</title>
-    <!-- CSS and JS all in one file for mental company web profile -->
-    <style>
-        :root {
-            --bg: #0C0C0C;
-            --surface: #1E1E1E;
-            --accent: #00FF00;
-            --text: #FFFFFF;
-            --text-muted: #A9A9B0;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ibrahim Ahmed | CV</title>
 
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.6;
-        }
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+    color: #222;
+}
 
-        .hero {
-            padding: 80px 20px;
-            text-align: center;
-            background: linear-gradient(180deg, #111 0%, #000 100%);
-            border-bottom: 1px solid #333;
-        }
+.container {
+    width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+}
 
-        .hero h1 {
-            font-size: 3.5rem;
-            color: var(--accent);
-            margin: 10px 0;
-            text-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
-        }
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
-        .card {
-            background: var(--surface);
-            padding: 40px;
-            border-radius: 16px;
-            margin: 40px auto;
-            max-width: 800px;
-            border: 1px solid #333;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
-            transition: transform 0.3s ease;
-        }
+/* PROFILE */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
 
-        .card:hover {
-            transform: translateY(-5px);
-        }
+.profile img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #000;
+}
 
-        .btn {
-            display: inline-block;
-            padding: 15px 40px;
-            background: var(--accent);
-            color: #000;
-            font-weight: bold;
-            border-radius: 30px;
-            text-decoration: none;
-            font-size: 1.2rem;
-            transition: 0.3s;
-            margin-top: 20px;
-        }
+h1 {
+    margin-bottom: 5px;
+}
 
-        .btn:hover {
-            box-shadow: 0 0 20px var(--accent);
-            transform: scale(1.05);
-        }
+h2 {
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
 
-        .icon {
-            width: 140px;
-            height: 140px;
-            border-radius: 24px;
-            box-shadow: 0 0 30px rgba(0, 255, 0, 0.2);
-            margin-bottom: 20px;
-        }
+p {
+    line-height: 1.6;
+}
 
-        h2 {
-            border-bottom: 2px solid var(--accent);
-            padding-bottom: 10px;
-            display: inline-block;
-            margin-top: 0;
-        }
+.contact {
+    text-align: right;
+}
 
-        ul {
-            padding-right: 20px;
-        }
+/* SKILLS */
+.skill-category {
+    margin-top: 10px;
+}
 
-        li {
-            margin-bottom: 15px;
-            font-size: 1.1rem;
-        }
-    </style>
+.skill-category h3 {
+    margin-bottom: 5px;
+}
+
+.skills span {
+    display: inline-block;
+    border: 1px solid #000;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.job, .project {
+    margin-top: 10px;
+}
+
+ul {
+    padding-left: 20px;
+}
+</style>
+
 </head>
 
 <body>
-    <div class="hero">
-        <img src="mental_browser_icon.png" class="icon" alt="Mental Browser Logo">
-        <h1>Mental Browser</h1>
-        <p style="font-size: 1.5rem; color: var(--text-muted); max-width: 700px; margin: 0 auto;">المتصفح الأقوى والأذكى
-            المطور برمجياً لينافس عمالقة التكنولوجيا.</p>
-        <a href="../windows/MentalBrowser_Setup.exe" class="btn" onclick="trackDownload()">🚀 تحميل متصفح Mental لنظام
-            Windows</a>
+
+<div class="container">
+
+<div class="header">
+
+    <div class="profile">
+        <img src="file:///C:/Users/me/Pictures/Camera%20Roll/Gemini_Generated_Image_u1takiu1takiu1ta.png" alt="Profile Picture">
+        <div>
+            <h1>Ibrahim Ahmed</h1>
+            <p><b>Game Developer | Full Stack Developer</b></p>
+        </div>
     </div>
 
-    <div class="card">
-        <h2>عن شركة MENTAL</h2>
-        <p style="font-size: 1.1rem; text-align: justify;">
-            شركة <strong>Mental</strong> هي كيان تقني وبرمجي متقدم يهدف لمنافسة كبرى وأعرق الشركات العالمية مثل Google.
-            تأسست الشركة برؤية لتغيير مفهوم التكنولوجيا على يد المؤسس ورئيس الشركة السيد <strong>إبراهيم أحمد رفعت رايم
-                محمد عبد الرحيم</strong>، بمساعدة المساعد الإداري والتنفيذي السيد <strong>وائل فتحي</strong>.
-        </p>
-        <p style="font-size: 1.1rem; text-align: justify;">
-            نقوم بتطوير أدوات احترافية مدعومة بالذكاء الاصطناعي وتقنيات برمجية خارقة لدعم المبرمجين والمستخدمين، وإعادة
-            صياغة تجربة تصفح الإنترنت بالكامل لتكون أسرع، وأكثر أماناً وإلهاماً.
-        </p>
+    <div class="contact">
+        <p>Email: ebrahimraya7@gmail.com</p>
+        <p>Phone: 01095953363</p>
+        <p>Location: Egypt</p>
     </div>
 
-    <div class="card">
-        <h2>المميزات الخارقة للمتصفح</h2>
-        <ul>
-            <li><strong>محرك بحث ذكي مدمج (C++ TF-IDF):</strong> يوفر نتائج فورية ودقيقة داخل المتصفح، متفوقاً على آليات
-                البحث التقليدية بفضل الاعتماد على بنية الموارد المحلية وخوارزميات مخصصة للذكاء الصناعي.</li>
-            <li><strong>مدير تحميل لا يُقهر (Go SmartDownloader):</strong> يمكنك استئناف التحميل عند انقطاع الإنترنت بلا
-                أي ضياع في البيانات، بفضل تقنية خيوط المعالجة المتوازية وقراءة نطاق الملفات الديناميكية المتوافقة مع
-                أعتى السيرفرات.</li>
-            <li><strong>واجهة وتيرمينال المخترقين (Root Terminal):</strong> التحكم الكامل بالمتصفح، الكاش المخفي، وجدولة
-                التحميلات من خلال شاشة أوامر خاصة بالمحترفين والمطورين، لبيئة أكثر مرونة من Google Chrome أو Opera.</li>
-            <li><strong>حماية واستقرار:</strong> تم بناء المتصفح على معمارية عازلة للصفحات (Sandbox Sandbox-IPC) لمنع
-                تسرب البيانات والتصدي للبرامج الخبيثة ووقف الهجمات بشكل لحظي.</li>
-        </ul>
+</div>
+
+<h2>Professional Summary</h2>
+<p>
+Full Stack & Game Developer with strong experience in building interactive web applications and 2D/3D games.
+Skilled in modern frontend frameworks, backend development, and game engines. Passionate about performance optimization,
+user experience, and scalable systems.
+</p>
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+    <div class="skill-category">
+        <h3>Frontend Development</h3>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React.js</span>
+        <span>Next.js</span>
     </div>
 
-    <script>
-        // Simple JS Tracker
-        function trackDownload() {
-            console.log("Download initiated for Mental Browser Windows x64 Version.");
-            alert("شكراً لتحميل متصفح MENTAL! سيبدأ التحميل الآن.\nتأكد من تنصيب الملف بـصلاحيات المسؤول (Run as Administrator).");
-        }
-    </script>
+    <div class="skill-category">
+        <h3>Backend Development</h3>
+        <span>Node.js</span>
+        <span>PHP</span>
+        <span>Firebase</span>
+    </div>
+
+    <div class="skill-category">
+        <h3>Game Development</h3>
+        <span>Godot Engine</span>
+        <span>Three.js</span>
+        <span>2D & 3D Game Design</span>
+    </div>
+
+    <div class="skill-category">
+        <h3>Tools & Other</h3>
+        <span>Git</span>
+        <span>UI/UX Design</span>
+        <span>Problem Solving</span>
+    </div>
+
+</div>
+
+<h2>Experience</h2>
+
+<div class="job">
+    <p><b>Independent Full Stack & Game Developer</b></p>
+    <p>2024 - Present</p>
+    <ul>
+        <li>Developed full stack web applications using React, Next.js, and Node.js.</li>
+        <li>Built and published 2D and 3D games using Godot and Three.js.</li>
+        <li>Designed user interfaces with strong focus on UX.</li>
+        <li>Optimized performance and scalability of applications.</li>
+    </ul>
+</div>
+
+<h2>Projects</h2>
+
+<div class="project">
+    <p><b>3D Zombie Shooter Game</b></p>
+    <ul>
+        <li>Developed using Three.js with real-time rendering.</li>
+        <li>Implemented shooting mechanics and enemy AI.</li>
+    </ul>
+</div>
+
+<div class="project">
+    <p><b>Online Game Store Platform</b></p>
+    <ul>
+        <li>Full stack platform using Firebase and JavaScript.</li>
+        <li>User authentication and game upload system.</li>
+    </ul>
+</div>
+
+<div class="project">
+    <p><b>Platformer Game</b></p>
+    <ul>
+        <li>Built with dynamic level generation.</li>
+        <li>Score saving system using browser storage.</li>
+    </ul>
+</div>
+
+<h2>Education</h2>
+<p>Self-taught Developer | Continuous Learning in Web & Game Development</p>
+
+<h2>Languages</h2>
+<ul>
+    <li>Arabic: Native</li>
+    <li>English: Good</li>
+</ul>
+
+<h2>Additional Information</h2>
+<ul>
+    <li>Strong problem-solving mindset</li>
+    <li>Fast learner and adaptable</li>
+    <li>Ability to work independently and in teams</li>
+</ul>
+
+</div>
+
 </body>
-
 </html>
